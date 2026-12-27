@@ -22,11 +22,11 @@ const Employees = () => {
         setTimeout(() => {
             setLoading(false);
         }, 1000);
-    }, []);
+    }, [selectedDept]);
 
     useEffect(() => {
         fetchEmployees();
-    }, []);
+    }, [fetchEmployees]);
 
     const filltered = employees.filter((emp) =>
         `${emp.firstName} ${emp.lastName} ${emp.position}`
@@ -64,7 +64,9 @@ const Employees = () => {
                 </div>
                 <select
                     value={selectedDept}
-                    onChange={(e) => setSelectedDept(e.target.value)}
+                    onChange={(e) => {
+                        setSelectedDept(e.target.value);
+                    }}
                     className='max-w-40'
                 >
                     <option value=''>All Departments</option>
