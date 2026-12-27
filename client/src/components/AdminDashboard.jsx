@@ -1,6 +1,4 @@
 import { BuildingIcon, FileTextIcon, UserIcon } from 'lucide-react';
-import React from 'react';
-import { Link } from 'react-router-dom';
 
 const AdminDashboard = ({ data }) => {
     const stats = [
