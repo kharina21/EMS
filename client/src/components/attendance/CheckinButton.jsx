@@ -15,12 +15,8 @@ const CheckinButton = ({ todayRecord, onAction }) => {
     if (todayRecord?.checkOut) {
         return (
             <div className='flex flex-col items-center justify-center p-8 bg-slate-50 rounded-2xl border border-slate-200'>
-                <h3 className='text-lg font-bold text-slate-900'>
-                    Work DAy Completed
-                </h3>
-                <p className='text-slate-500 text-sm mt-1'>
-                    Great job! See you tomorrow!
-                </p>
+                <h3 className='text-lg font-bold text-slate-900'>Work DAy Completed</h3>
+                <p className='text-slate-500 text-sm mt-1'>Great job! See you tomorrow!</p>
             </div>
         );
     }
@@ -43,16 +39,10 @@ const CheckinButton = ({ todayRecord, onAction }) => {
                 )}
                 <div className='relative flex flex-col items-center text-center'>
                     <h2 className='text-lg font-medium mb-1'>
-                        {loading
-                            ? 'Processing...'
-                            : isCheckedIn
-                              ? 'Clock Out'
-                              : 'Clock In'}
+                        {loading ? 'Processing...' : isCheckedIn ? 'Clock Out' : 'Clock In'}
                     </h2>
                     <p className='text-xs opacity-80'>
-                        {isCheckedIn
-                            ? 'Click to end your shift'
-                            : 'Start your work day'}
+                        {isCheckedIn ? 'Click to end your shift' : 'Start your work day'}
                     </p>
                 </div>
             </button>
