@@ -46,11 +46,8 @@ const App = () => {
                     <Route path='/settings' element={<Settings />} />
                     <Route path='/payslips' element={<Payslips />} />
                 </Route>
-                <Route path='/print/payslip/:id' element={<PrintPayslip />} />
-                <Route
-                    path='/*'
-                    element={<Navigate to='/dashboard' replace />}
-                />
+                <Route path='/print/payslips/:id' element={<PrintPayslip />} />
+                <Route path='/*' element={<Navigate to='/dashboard' replace />} />
             </Routes>
         </>
     );
