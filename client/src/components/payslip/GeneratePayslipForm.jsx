@@ -124,7 +124,7 @@ const GeneratePayslipForm = ({ employees, onSuccess }) => {
                                 <button
                                     type='button'
                                     className='btn-secondary'
-                                    onClick={() => isOpen(false)}
+                                    onClick={() => setIsOpen(false)}
                                 >
                                     Cancel
                                 </button>
