@@ -1,6 +1,6 @@
 {
     "files.eol": "\n",
     "files.autoSave": "onWindowChange",
-    "prettier.printWidth": 100,
+    "prettier.printWidth": 120,
     "git.ignoreLimitWarning": true
 }

@@ -3,6 +3,9 @@ import cors from 'cors';
 import dotenv from 'dotenv';
 import multer from 'multer';
 import connectDB from './config/db.js';
+import employeeRoutes from './routes/employeeRoutes.js';
+import authRoutes from './routes/authRoutes.js';
+import profileRoutes from './routes/profileRoutes.js';
 
 dotenv.config();
 
@@ -15,9 +18,9 @@ app.use(express.json());
 app.use(multer().none());
 
 //Routes
-app.get('/', (req, res) => {
-    res.send('Server is running');
-});
+app.use('/api/employees', employeeRoutes);
+app.use('/api/auth', authRoutes);
+app.use('/api/profile', profileRoutes);
 
 connectDB().then(() => {
     app.listen(PORT, () => {
