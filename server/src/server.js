@@ -6,6 +6,7 @@ import connectDB from './config/db.js';
 import employeeRoutes from './routes/employeeRoutes.js';
 import authRoutes from './routes/authRoutes.js';
 import profileRoutes from './routes/profileRoutes.js';
+import attendanceRoutes from './routes/attendanceRoutes.js';
 
 dotenv.config();
 
@@ -21,6 +22,7 @@ app.use(multer().none());
 app.use('/api/employees', employeeRoutes);
 app.use('/api/auth', authRoutes);
 app.use('/api/profile', profileRoutes);
+app.use('api/attendances', attendanceRoutes);
 
 connectDB().then(() => {
     app.listen(PORT, () => {
