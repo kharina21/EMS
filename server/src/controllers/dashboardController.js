@@ -1,10 +1,10 @@
 //Get dashboard for Employee and Admin
 
 import { DEPARTMENTS } from '../constants/departments.js';
-import Attendance from '../modals/Attendance.js';
-import Employee from '../modals/Employee.js';
-import LeaveApplication from '../modals/LeaveApplication.js';
-import Payslip from '../modals/Payslip.js';
+import Attendance from '../models/Attendance.js';
+import Employee from '../models/Employee.js';
+import LeaveApplication from '../models/LeaveApplication.js';
+import Payslip from '../models/Payslip.js';
 
 //GET api/dashboard
 export const getDashboard = async (req, res) => {

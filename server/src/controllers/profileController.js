@@ -1,4 +1,4 @@
-import Employee from '../modals/Employee.js';
+import Employee from '../models/Employee.js';
 
 //get profile
 //GET /api/profile

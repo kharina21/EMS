@@ -1,7 +1,7 @@
 //Create leave
 
-import Employee from '../modals/Employee.js';
-import LeaveApplication from '../modals/LeaveApplication.js';
+import Employee from '../models/Employee.js';
+import LeaveApplication from '../models/LeaveApplication.js';
 
 //POST /api/leave
 export const createLeave = async (req, res) => {

@@ -1,7 +1,7 @@
 //Clock in/out for employee
 
-import Attendance from '../modals/Attendance.js';
-import Employee from '../modals/Employee.js';
+import Attendance from '../models/Attendance.js';
+import Employee from '../models/Employee.js';
 
 //POST /api/attendance
 export const clockIn = async (req, res) => {

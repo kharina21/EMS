@@ -1,6 +1,6 @@
-import Employee from '../modals/Employee.js';
+import Employee from '../models/Employee.js';
 import bcrypt from 'bcrypt';
-import User from '../modals/User.js';
+import User from '../models/User.js';
 
 //Get employees
 //GET /api/employees
