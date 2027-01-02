@@ -77,5 +77,8 @@ export const getPayslipById = async (req, res) => {
         };
 
         return res.status(200).json({ success: true, data: result });
-    } catch (error) {}
+    } catch (error) {
+        console.error('Error in getPayslipById:', error);
+        res.status(500).json({ message: 'Internal server error' });
+    }
 };

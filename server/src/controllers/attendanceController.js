@@ -68,7 +68,7 @@ export const getAttendance = async (req, res) => {
         if (!employee) return res.status(404).json({ error: 'Employee not found' });
         const limit = parseInt(req.query.limit) || 30;
 
-        const history = (await Attendance.find({ employeeId: employee._id })).sort({ date: -1 }).limit(limit);
+        const history = await Attendance.find({ employeeId: employee._id }).sort({ date: -1 }).limit(limit);
 
         return res.status(200).json({ data: history, employee: { isDeleted: employee.isDeleted } });
     } catch (error) {

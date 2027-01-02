@@ -71,7 +71,7 @@ export const getLeaves = async (req, res) => {
 
             return res.status(200).json({ success: true, data });
         } else {
-            const employee = await Employee.findOne({ userId: session.userId });
+            const employee = await Employee.findOne({ userId: session.userId }).lean();
             if (!employee) {
                 return res.status(404).json({ error: 'Employee Not Found' });
             }

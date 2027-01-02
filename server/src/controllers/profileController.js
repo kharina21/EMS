@@ -5,7 +5,7 @@ import Employee from '../modals/Employee.js';
 export const getProfile = async (req, res) => {
     try {
         const session = req.session;
-        const employee = await Employee.findOne({ user: session.userId });
+        const employee = await Employee.findOne({ userId: session.userId });
 
         if (!employee) {
             //Authenticated user is not employee - return admin profile

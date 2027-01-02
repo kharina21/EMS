@@ -59,6 +59,7 @@ export const createEmployee = async (req, res) => {
             userId: user._id,
             firstName,
             lastName,
+            email,
             phone,
             position,
             department: department || 'Engineering',
@@ -85,6 +86,8 @@ export const updateEmployee = async (req, res) => {
             firstName,
             lastName,
             phone,
+            email,
+            joinDate,
             position,
             department,
             basicSalary,
@@ -105,6 +108,7 @@ export const updateEmployee = async (req, res) => {
                 firstName,
                 lastName,
                 phone,
+                email,
                 position,
                 department: department || 'Engineering',
                 basicSalary: Number(basicSalary) || 0,
@@ -123,7 +127,7 @@ export const updateEmployee = async (req, res) => {
 
         await User.findByIdAndUpdate(employee.userId, userUpdate);
 
-        return res.status(201).json({ success: true, employee: updateEmployee });
+        return res.status(200).json({ success: true, employee: updateEmployee });
     } catch (error) {
         console.error('Error updating employee:', error);
         return res.status(500).json({ error: 'Failed to update employee' });

@@ -16,7 +16,7 @@ export const protect = (req, res, next) => {
         req.session = session;
         next();
     } catch (error) {
-        res.status(500).json({ error: 'Unauthorized' });
+        res.status(401).json({ error: 'Unauthorized' });
     }
 };
 
